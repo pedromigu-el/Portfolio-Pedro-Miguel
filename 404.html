@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 | Página não encontrada — Pedro Miguel</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17191D">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .error-card {
+      max-width: 520px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+    }
+
+    .error-code {
+      font-family: var(--font-mono);
+      font-size: clamp(3.5rem, 10vw, 5.5rem);
+      font-weight: 700;
+      color: var(--color-accent);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .error-title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .error-desc {
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-circuit-grid" aria-hidden="true"></div>
+  <main class="error-page">
+    <div class="error-card">
+      <div class="error-code">404</div>
+      <h1 class="error-title">Sinal não encontrado / Page Not Found</h1>
+      <p class="error-desc">
+        O endereço acessado não existe ou foi movido. Retorne à página inicial do portfólio de Pedro Miguel.
+      </p>
+      <a href="./" class="btn btn-primary">Voltar ao Portfólio</a>
+    </div>
+  </main>
+</body>
+
+</html>

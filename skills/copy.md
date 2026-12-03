@@ -1,0 +1,1 @@
+voce deve escolher as melhores palavras, com maior tendencia de mercado, tendencia focada no nosso periodo (dezembro de 2026). palavras-chave com o melhor criterio possivel alinhado ao meu planejamento de carreira
