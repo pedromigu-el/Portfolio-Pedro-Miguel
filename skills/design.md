@@ -1,75 +1,46 @@
-DIRETRIZES DE DESIGN — PORTFÓLIO PEDRO MIGUEL
+# Diretrizes de design — Portfólio Pedro Miguel
 
-Desenvolva um portfólio profissional de alto padrão, com estética tecnológica, industrial, minimalista e sofisticada.
+## Objetivo
+Criar uma presença digital profissional de alto padrão, com estética tecnológica, industrial, minimalista e sofisticada. Comunicar competência técnica, confiabilidade, evolução profissional e curiosidade tecnológica.
 
-O projeto deve transmitir competência técnica, inovação, profissionalismo e visão de futuro.
+## Identidade visual
+- Grafite profundo: `#17191D`
+- Cinza tecnológico: `#292D33`
+- Branco: `#F5F5F5`
+- Amarelo elétrico: `#EED202`
+- Cinza secundário: `#A5AAB2`
 
-IDENTIDADE VISUAL
+Tipografia preferencial:
+- Space Grotesk: títulos e destaques.
+- Inter: textos e interface.
+- JetBrains Mono: metadados e detalhes técnicos.
 
-Utilize uma paleta baseada em:
+Manter consistência com os tokens já existentes. Centralizar cores e tipografia em variáveis CSS, evitando duplicação.
 
-Grafite profundo: #17191D
+## Direção criativa
+Inspirar-se em interfaces de tecnologia, automação industrial, fabricantes de equipamentos e portfólios técnicos contemporâneos.
 
-Cinza tecnológico: #292D33
+Priorizar tipografia legível, hierarquia visual forte, espaçamento consistente, contraste adequado, diagramas relevantes, microinterações discretas, transições otimizadas e layout responsivo.
 
-Branco: #F5F5F5
+## Estrutura recomendada
+1. Hero: nome, posicionamento e resumo.
+2. Sobre: trajetória e interesses.
+3. Experiência: cronologia e responsabilidades reais.
+4. Competências: separar prática de conhecimentos adquiridos em cursos.
+5. Formação e certificados: categorias e cargas horárias confirmadas.
+6. Projetos: objetivo, estágio, tecnologias e contribuição real.
+7. Tecnologias e ferramentas.
+8. Contato e LinkedIn.
 
-Amarelo elétrico: #EED202
+## Experiência do usuário
+- Navegação intuitiva e previsível.
+- Conteúdo escaneável e textos objetivos.
+- Detalhes expansíveis para aprofundamentos.
+- Projeto mobile-first e validação em desktop.
+- Respeitar `prefers-reduced-motion`.
+- Garantir foco visível e navegação por teclado.
 
-Cinza secundário: #A5AAB2
+## Evitar
+Excesso de efeitos, animações e gradientes; aparência genérica; barras de proficiência com percentuais arbitrários; indicadores fictícios; imagens de equipamentos, projetos ou certificados que não pertençam ao histórico real.
 
-DIREÇÃO CRIATIVA
-
-Utilize referências visuais de interfaces de empresas de tecnologia, fabricantes de automação industrial e portfólios profissionais internacionais.
-
-Priorize:
-
-Tipografia moderna e altamente legível.
-
-Hierarquia visual consistente.
-
-Animações fluidas e discretas.
-
-Microinterações.
-
-Transições suaves.
-
-Elementos gráficos inspirados em circuitos eletrônicos.
-
-Diagramas e elementos de automação.
-
-Ilustrações técnicas.
-
-Cards interativos.
-
-Layout responsivo.
-
-ESTRUTURA VISUAL
-
-Hero section com nome, posicionamento profissional e apresentação objetiva.
-
-Sobre mim.
-
-Experiências profissionais.
-
-Competências técnicas.
-
-Formação e cursos.
-
-Projetos e aplicações práticas.
-
-Tecnologias e ferramentas.
-
-Contato e LinkedIn.
-
-EXPERIÊNCIA DO USUÁRIO
-
-O site deve ser rápido, acessível, responsivo e intuitivo.
-
-Implemente animações com desempenho otimizado, respeitando a preferência por movimento reduzido do usuário.
-
-Evite excesso de efeitos, textos longos, elementos decorativos desnecessários e aparência de template genérico.
-
-O resultado deve parecer um portfólio profissional desenvolvido sob medida, com qualidade visual comparável a apresentações digitais de profissionais de tecnologia e engenharia.
-
-Não utilize imagens de projetos, equipamentos ou certificados que não pertençam ao histórico real de Pedro.
+Toda imagem, mockup ou diagrama deve ser identificado corretamente. Ilustrações conceituais não podem ser apresentadas como fotografias de trabalho executado por Pedro.

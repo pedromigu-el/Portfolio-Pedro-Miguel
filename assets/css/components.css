@@ -749,6 +749,24 @@
   transform: translateY(-2px);
 }
 
+.course-featured {
+  border-color: var(--color-accent-border);
+}
+
+.course-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.course-hours {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
 .course-card h4 {
   font-size: 0.96rem;
   font-weight: 600;
@@ -758,6 +776,54 @@
 .course-inst {
   font-size: 0.82rem;
   color: var(--color-text-muted);
+}
+
+.course-status {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* Academic Recognition (OMASP) */
+.academic-award {
+  margin-top: 2.5rem;
+  padding: 1.75rem 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.award-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.award-year {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.academic-award h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.academic-award p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  max-width: 72ch;
 }
 
 /* Tech Cards */

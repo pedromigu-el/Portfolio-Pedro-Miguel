@@ -78,18 +78,18 @@ window.PORTFOLIO_DATA = {
       title: { pt: 'IA, Programação & Indústria 4.0', en: 'AI, Programming & Industry 4.0' },
       items: {
         pt: [
-          'IA Generativa (Google Antigravity)',
+          'Desenvolvimento de Aplicações com IA Generativa (Google Antigravity)',
           'Programação em Python',
           'Power BI',
-          'Implantação de Serviços em Nuvem',
+          'Computação em Nuvem (Google Cloud)',
           'Automação Residencial Inteligente',
           'Indústria 4.0, 5G & Segurança Cibernética'
         ],
         en: [
-          'Generative AI (Google Antigravity)',
+          'Generative AI App Development (Google Antigravity)',
           'Python Programming',
           'Power BI',
-          'Cloud Services Deployment',
+          'Cloud Computing (Google Cloud)',
           'Smart Home Automation',
           'Industry 4.0, 5G & Cybersecurity'
         ]
@@ -288,95 +288,115 @@ window.PORTFOLIO_DATA = {
     // Presenciais (ordenados por relevância)
     {
       type: 'presencial',
-      title: { pt: 'Desenvolvimento de Aplicações com IA Generativa Utilizando Google Antigravity', en: 'Generative AI Application Development with Google Antigravity' },
-      institution: 'SENAI Cyber e IA, São Caetano do Sul-SP'
+      featured: true,
+      hours: '40h',
+      status: { pt: 'Em andamento · Prev. 14/12/2026', en: 'In Progress · Est. Dec 14, 2026' },
+      title: { pt: 'Desenvolvimento de Aplicações com IA Generativa utilizando Google Antigravity', en: 'Generative AI Application Development with Google Antigravity' },
+      institution: 'SENAI Cyber e IA, São Caetano do Sul/SP'
     },
     {
       type: 'presencial',
+      hours: '80h',
       title: { pt: 'Programação em Python', en: 'Python Programming' },
-      institution: 'SENAI A. Jacob Lafer, Santo André-SP'
+      institution: 'SENAI A. Jacob Lafer, Santo André/SP'
     },
     {
       type: 'presencial',
-      title: { pt: 'Implantação de Serviços em Nuvem', en: 'Cloud Services Deployment' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      hours: '40h',
+      title: { pt: 'Implantação de Serviços em Nuvem — Google Cloud Foundations', en: 'Cloud Services Deployment — Google Cloud Foundations' },
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'presencial',
+      hours: '20h',
       title: { pt: 'Power BI', en: 'Power BI' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'presencial',
+      hours: '40h',
       title: { pt: 'Técnicas de Instalação de Som Automotivo', en: 'Automotive Sound Installation Techniques' },
-      institution: 'SENAI Automobilística, Ipiranga-SP'
+      institution: 'SENAI Automobilística, Ipiranga/SP'
     },
 
-    // EAD (ordenados por relevância)
+    // EAD (ordenados por relevância — total 163h)
     {
       type: 'ead',
+      hours: '20h',
       title: { pt: 'Desvendando a Indústria 4.0', en: 'Unveiling Industry 4.0' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
-      title: { pt: 'Fluência em I.A', en: 'AI Fluency' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      hours: '8h',
+      title: { pt: 'Fluência — Fundamentos da Inteligência Artificial', en: 'Fluency — Artificial Intelligence Fundamentals' },
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '4h',
       title: { pt: 'Ética na Inteligência Artificial', en: 'Ethics in Artificial Intelligence' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '4h',
       title: { pt: 'Por Dentro da Segurança Cibernética', en: 'Inside Cybersecurity' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '15h',
       title: { pt: 'Desvendando o 5G', en: 'Unveiling 5G' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '4h',
       title: { pt: 'Privacidade e Proteção de Dados (LGPD)', en: 'Data Privacy & Protection (LGPD)' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
-      title: { pt: 'Fundamentos da Gestão de Projetos', en: 'Project Management Fundamentals' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      hours: '12h',
+      title: { pt: 'Fundamentos da Gestão de Projetos Aplicados na Indústria', en: 'Project Management Fundamentals Applied to Industry' },
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '8h',
       title: { pt: 'Design Thinking', en: 'Design Thinking' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '20h',
       title: { pt: 'Desvendando a Descarbonização', en: 'Unveiling Decarbonization' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '20h',
       title: { pt: 'Economia Circular', en: 'Circular Economy' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '20h',
       title: { pt: 'Web 3.0', en: 'Web 3.0' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
+      hours: '20h',
       title: { pt: 'Empreender SENAI', en: 'SENAI Entrepreneurship' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     },
     {
       type: 'ead',
-      title: { pt: 'Gestão de Tempo', en: 'Time Management' },
-      institution: 'SENAI Jairo Candido, Mauá-SP'
+      hours: '8h',
+      title: { pt: 'Gestão do Tempo', en: 'Time Management' },
+      institution: 'SENAI Jairo Candido, Mauá/SP'
     }
   ],
 
@@ -391,8 +411,8 @@ window.PORTFOLIO_DATA = {
     {
       title: { pt: 'Software, Dados & IA', en: 'Software, Data & AI' },
       items: {
-        pt: ['Python', 'Power BI', 'Google Antigravity', 'IA Generativa', 'Computação em Nuvem', 'HTML5', 'CSS3', 'JavaScript'],
-        en: ['Python', 'Power BI', 'Google Antigravity', 'Generative AI', 'Cloud Computing', 'HTML5', 'CSS3', 'JavaScript']
+        pt: ['Python', 'Power BI', 'Google Antigravity', 'IA Generativa', 'Google Cloud', 'HTML5', 'CSS3', 'JavaScript'],
+        en: ['Python', 'Power BI', 'Google Antigravity', 'Generative AI', 'Google Cloud', 'HTML5', 'CSS3', 'JavaScript']
       }
     },
     {

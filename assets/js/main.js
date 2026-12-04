@@ -12,7 +12,12 @@
   const i18n = window.PORTFOLIO_I18N || {};
   const data = window.PORTFOLIO_DATA || {};
 
-  let currentLang = localStorage.getItem(STORAGE_KEY) || 'pt';
+  let currentLang = 'pt';
+  try {
+    currentLang = localStorage.getItem(STORAGE_KEY) || 'pt';
+  } catch (_) {
+    currentLang = 'pt';
+  }
   if (!i18n[currentLang]) currentLang = 'pt';
 
   let activeProjectFilter = 'all';
@@ -227,14 +232,17 @@
         const title = getLocalized(course.title, currentLang);
         const typeLabel = course.type === 'presencial' ? presencialLabel : eadLabel;
         const badgeClass = course.type === 'presencial' ? 'badge-outline' : 'badge-muted';
+        const statusText = course.status ? getLocalized(course.status, currentLang) : '';
 
         return `
-          <article class="course-card reveal is-visible">
-            <div>
+          <article class="course-card ${course.featured ? 'course-featured' : ''} reveal is-visible">
+            <div class="course-card-top">
               <span class="badge ${badgeClass}">${typeLabel}</span>
+              ${course.hours ? `<span class="course-hours">${course.hours}</span>` : ''}
             </div>
             <h4>${title}</h4>
             <p class="course-inst">${course.institution}</p>
+            ${statusText ? `<span class="course-status">${statusText}</span>` : ''}
           </article>
         `;
       })
@@ -267,7 +275,11 @@
   function applyLanguage(lang, shouldAnnounce) {
     if (!i18n[lang]) return;
     currentLang = lang;
-    localStorage.setItem(STORAGE_KEY, lang);
+    try {
+      localStorage.setItem(STORAGE_KEY, lang);
+    } catch (_) {
+      // Ignore storage restrictions
+    }
 
     document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
     document.documentElement.dataset.lang = lang;
@@ -301,6 +313,15 @@
       btn.setAttribute('aria-pressed', String(isMatch));
     });
 
+    const menuToggle = document.getElementById('menu-toggle');
+    if (menuToggle) {
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      const labelKey = isExpanded ? 'a11y.menuClose' : 'a11y.menuOpen';
+      if (i18n[lang][labelKey]) {
+        menuToggle.setAttribute('aria-label', i18n[lang][labelKey]);
+      }
+    }
+
     renderSkills();
     renderProjects();
     renderCourses();
@@ -317,6 +338,27 @@
         const targetLang = btn.getAttribute('data-lang-btn');
         if (targetLang && targetLang !== currentLang) {
           applyLanguage(targetLang, true);
+        }
+      });
+    });
+  }
+
+  function initTablistKeyboard(selector) {
+    const tabs = Array.from(document.querySelectorAll(selector));
+    if (!tabs.length) return;
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('keydown', (e) => {
+        let nextIndex = null;
+        if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home') nextIndex = 0;
+        else if (e.key === 'End') nextIndex = tabs.length - 1;
+
+        if (nextIndex !== null) {
+          e.preventDefault();
+          tabs[nextIndex].focus();
+          tabs[nextIndex].click();
         }
       });
     });
@@ -347,6 +389,9 @@
         renderCourses();
       });
     });
+
+    initTablistKeyboard('[data-project-filter]');
+    initTablistKeyboard('[data-course-filter]');
   }
 
   /* ---------- Mobile Navigation ---------- */
@@ -409,7 +454,13 @@
 
       navLinks.forEach((link) => {
         const href = link.getAttribute('href');
-        link.classList.toggle('is-active', href === `#${currentId}`);
+        const isMatch = href === `#${currentId}`;
+        link.classList.toggle('is-active', isMatch);
+        if (isMatch) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
       });
     }
 
