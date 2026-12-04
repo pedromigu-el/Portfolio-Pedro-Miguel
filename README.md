@@ -1,6 +1,6 @@
 # Portfólio Profissional — Pedro Miguel
 
-Portfólio profissional estático desenvolvido em **HTML5, CSS3 e JavaScript puro**, focado no posicionamento de **Pedro Miguel** nas áreas de **Eletroeletrônica, Automação Industrial e Tecnologias Aplicadas**.
+Portfólio profissional estático desenvolvido em **HTML5, CSS3 e JavaScript puro**, focado no meu posicionamento nas áreas de **Eletroeletrônica, Automação Industrial e Tecnologias Aplicadas**.
 
 O site é 100% estático, responsivo, bilíngue (**Português Brasileiro e Inglês**) e preparado para hospedagem contínua e gratuita no **GitHub Pages**, sem depender de servidor local ou computador ligado.
 
