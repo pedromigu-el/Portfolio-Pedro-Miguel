@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pedromigu-el.github.io/Portfolio-Pedro-Miguel/sitemap.xml

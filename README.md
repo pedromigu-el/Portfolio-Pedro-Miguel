@@ -29,18 +29,21 @@ Portfolio/
 ├── .nojekyll                   # Garante entrega direta de arquivos estáticos no GitHub Pages
 ├── 404.html                    # Página personalizada de erro 404
 ├── index.html                  # Página principal do portfólio
+├── robots.txt                  # Diretivas de indexação para mecanismos de busca
+├── sitemap.xml                 # Mapa do site para SEO
 └── README.md                   # Documentação de uso e publicação
 ```
 
 ---
 
-## Antes de Publicar: Personalize seus Links de Contato
+## Links de Contato Configurados
 
-No arquivo `index.html` (seção `#contato`), substitua os links padrão pelos seus endereços reais:
+Os links oficiais já estão configurados em `index.html` (`#contato`):
 
-- **LinkedIn** (`id="link-linkedin"`): substitua `https://www.linkedin.com/` pela URL do seu perfil.
-- **GitHub** (`id="link-github"`): substitua `https://github.com/` pela URL do seu perfil.
-- **E-mail** (`id="link-email"`): substitua `mailto:contato@pedromiguel.dev` pelo seu e-mail profissional.
+- **LinkedIn:** `https://www.linkedin.com/in/pedro-miguel2305`
+- **GitHub:** `https://github.com/pedromigu-el`
+- **E-mail:** `pedromiguel.contatos@gmail.com`
+- **URL GitHub Pages:** `https://pedromigu-el.github.io/Portfolio-Pedro-Miguel/`
 
 > **Importante:** Não adicione senhas, tokens, documentos pessoais sensíveis ou chaves privadas no repositório público.
 

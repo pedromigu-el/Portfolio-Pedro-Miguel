@@ -6,20 +6,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pedro Miguel | Eletroeletrônica, Automação Industrial &amp; Tecnologias Aplicadas</title>
   <meta name="description"
-    content="Portfólio profissional de Pedro Miguel — Assistente Eletrônico na Marro Máquinas e Operatrizes, com experiência na Engemet. Especialista em Eletroeletrônica, Automação Industrial, CLPs, IHMs, PCBs e Tecnologias Aplicadas.">
+    content="Portfólio profissional de Pedro Miguel — Assistente Eletrônico na Marro Máquinas e Operatrizes, com experiência prévia na Engemet. Atuação prática em Eletroeletrônica, Automação Industrial, CLPs, IHMs, PCBs e Sistemas CNC.">
   <meta name="keywords"
     content="Pedro Miguel, Eletroeletrônica, Automação Industrial, Manutenção Eletrônica, CLP, IHM, CNC, PCB, Retrofitting, Elétrica Industrial, SENAI, Indústria 4.0, Inteligência Artificial Industrial, Mauá SP">
   <meta name="author" content="Pedro Miguel">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#17191D">
+  <link rel="canonical" href="https://pedromigu-el.github.io/Portfolio-Pedro-Miguel/">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pedromigu-el.github.io/Portfolio-Pedro-Miguel/">
   <meta property="og:title" content="Pedro Miguel | Eletroeletrônica &amp; Automação Industrial">
   <meta property="og:description"
     content="Portfólio profissional de Pedro Miguel — Eletroeletrônica, Automação Industrial, Manutenção de PCBs, CLPs, IHMs, Sistemas CNC e Tecnologias Aplicadas.">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pedro Miguel | Eletroeletrônica &amp; Automação Industrial">
+  <meta name="twitter:description"
+    content="Portfólio profissional de Pedro Miguel — Atuação prática em Eletroeletrônica, Automação Industrial, PCBs, CLPs, IHMs e Sistemas CNC.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
@@ -43,7 +51,12 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Pedro Miguel",
+    "url": "https://pedromigu-el.github.io/Portfolio-Pedro-Miguel/",
     "jobTitle": "Assistente Eletrônico",
+    "sameAs": [
+      "https://www.linkedin.com/in/pedro-miguel2305",
+      "https://github.com/pedromigu-el"
+    ],
     "worksFor": {
       "@type": "Organization",
       "name": "Marro Máquinas e Operatrizes"
@@ -79,7 +92,7 @@
   <!-- Header / Navigation -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#hero" class="brand" aria-label="Pedro Miguel — Início">
+      <a href="#hero" class="brand" aria-label="Pedro Miguel — Início" data-i18n-aria="a11y.brandHome">
         <span class="brand-mark" aria-hidden="true">
           <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
             <rect width="64" height="64" rx="14" fill="#292D33" />
@@ -96,7 +109,7 @@
         </span>
       </a>
 
-      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal" data-i18n-aria="a11y.mainNav">
         <ul class="nav-list">
           <li><a href="#sobre" class="nav-link" data-i18n="nav.about">Sobre</a></li>
           <li><a href="#experiencias" class="nav-link" data-i18n="nav.experience">Experiências</a></li>
@@ -110,7 +123,7 @@
 
       <div class="header-actions">
         <!-- Language Switcher -->
-        <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        <div class="lang-switch" role="group" aria-label="Seletor de idioma" data-i18n-aria="a11y.langSwitch">
           <button type="button" class="lang-btn is-active" data-lang-btn="pt" aria-pressed="true">PT</button>
           <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
         </div>
@@ -127,7 +140,7 @@
 
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <nav aria-label="Navegação móvel">
+      <nav aria-label="Navegação móvel" data-i18n-aria="a11y.mobileNav">
         <ul class="mobile-nav-list">
           <li><a href="#sobre" class="mobile-nav-link" data-i18n="nav.about">Sobre</a></li>
           <li><a href="#experiencias" class="mobile-nav-link" data-i18n="nav.experience">Experiências</a></li>
@@ -178,7 +191,7 @@
             <a href="#contato" class="btn btn-secondary" data-i18n="hero.ctaSecondary">Entrar em Contato</a>
           </div>
 
-          <div class="hero-metrics" aria-label="Destaques profissionais">
+          <div class="hero-metrics" aria-label="Destaques profissionais" data-i18n-aria="a11y.heroMetrics">
             <div class="metric-item">
               <span class="metric-value">2024–2026</span>
               <span class="metric-label" data-i18n="hero.metric1">Trajetória Industrial</span>
@@ -243,15 +256,15 @@
               <rect x="20" y="68" width="96" height="54" rx="8" fill="#1E2228" stroke="#3A4049" stroke-width="1.5" />
               <text x="68" y="92" text-anchor="middle" fill="#F5F5F5" font-family="JetBrains Mono, monospace"
                 font-size="11" font-weight="600">PCB</text>
-              <text x="68" y="109" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif"
-                font-size="9">Manutenção</text>
+              <text x="68" y="109" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif" font-size="9"
+                data-i18n="hero.svgPcb">Manutenção</text>
 
               <!-- Node Bottom-Left: Elétrica -->
               <rect x="20" y="238" width="96" height="54" rx="8" fill="#1E2228" stroke="#3A4049" stroke-width="1.5" />
               <text x="68" y="262" text-anchor="middle" fill="#F5F5F5" font-family="JetBrains Mono, monospace"
-                font-size="11" font-weight="600">PAINÉIS</text>
-              <text x="68" y="279" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif"
-                font-size="9">Elétrica Ind.</text>
+                font-size="11" font-weight="600" data-i18n="hero.svgPanelsTitle">PAINÉIS</text>
+              <text x="68" y="279" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif" font-size="9"
+                data-i18n="hero.svgPanelsSub">Elétrica Ind.</text>
 
               <!-- Node Top-Right: CNC & Retrofitting -->
               <rect x="344" y="68" width="96" height="54" rx="8" fill="#1E2228" stroke="#3A4049" stroke-width="1.5" />
@@ -263,9 +276,9 @@
               <!-- Node Bottom-Right: IA & 4.0 -->
               <rect x="344" y="238" width="96" height="54" rx="8" fill="#1E2228" stroke="#3A4049" stroke-width="1.5" />
               <text x="392" y="262" text-anchor="middle" fill="#EED202" font-family="JetBrains Mono, monospace"
-                font-size="11" font-weight="600">IA &amp; 4.0</text>
-              <text x="392" y="279" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif"
-                font-size="9">Diferencial</text>
+                font-size="11" font-weight="600" data-i18n="hero.svgAiTitle">IA &amp; 4.0</text>
+              <text x="392" y="279" text-anchor="middle" fill="#A5AAB2" font-family="Inter, sans-serif" font-size="9"
+                data-i18n="hero.svgAiSub">Diferencial</text>
 
               <!-- Junction Dots -->
               <circle cx="155" cy="95" r="4" fill="#EED202" />
@@ -276,7 +289,7 @@
             <div class="schematic-footer">
               <span>ENGEMET (2024–2025)</span>
               <span class="schematic-arrow">→</span>
-              <span class="text-accent">MARRO MÁQUINAS (2026–ATUAL)</span>
+              <span class="text-accent" data-i18n="hero.svgMarro">MARRO MÁQUINAS (2026–ATUAL)</span>
             </div>
           </div>
         </div>
@@ -529,13 +542,14 @@
           </p>
         </div>
 
-        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar projetos">
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar projetos"
+          data-i18n-aria="a11y.filterProjects">
           <button type="button" class="filter-btn is-active" data-project-filter="all" role="tab" aria-selected="true"
-            data-i18n="projects.filterAll">Todos</button>
+            aria-controls="projects-grid" data-i18n="projects.filterAll">Todos</button>
           <button type="button" class="filter-btn" data-project-filter="industrial" role="tab" aria-selected="false"
-            data-i18n="projects.filterIndustrial">Industrial</button>
+            aria-controls="projects-grid" data-i18n="projects.filterIndustrial">Atividades Profissionais</button>
           <button type="button" class="filter-btn" data-project-filter="personal" role="tab" aria-selected="false"
-            data-i18n="projects.filterPersonal">Pessoal &amp; Tecnologia</button>
+            aria-controls="projects-grid" data-i18n="projects.filterPersonal">Projetos Pessoais</button>
         </div>
 
         <div class="projects-grid" id="projects-grid">
@@ -594,13 +608,13 @@
         </div>
 
         <!-- Courses Filter -->
-        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar cursos">
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar cursos" data-i18n-aria="a11y.filterCourses">
           <button type="button" class="filter-btn is-active" data-course-filter="all" role="tab" aria-selected="true"
-            data-i18n="edu.filterAll">Todos os Cursos</button>
+            aria-controls="courses-grid" data-i18n="edu.filterAll">Todos os Cursos</button>
           <button type="button" class="filter-btn" data-course-filter="presencial" role="tab" aria-selected="false"
-            data-i18n="edu.filterPresencial">Presenciais</button>
+            aria-controls="courses-grid" data-i18n="edu.filterPresencial">Presenciais</button>
           <button type="button" class="filter-btn" data-course-filter="ead" role="tab" aria-selected="false"
-            data-i18n="edu.filterEad">EAD</button>
+            aria-controls="courses-grid" data-i18n="edu.filterEad">EAD</button>
         </div>
 
         <div class="courses-grid" id="courses-grid">
@@ -641,7 +655,7 @@
             <div class="contact-meta-list">
               <div class="contact-meta-item">
                 <span class="contact-meta-label" data-i18n="contact.locationLabel">Localização</span>
-                <span class="contact-meta-value">Mauá-SP · ABC Paulista, Brasil</span>
+                <span class="contact-meta-value" data-i18n="contact.locationValue">Mauá-SP · ABC Paulista, Brasil</span>
               </div>
               <div class="contact-meta-item">
                 <span class="contact-meta-label" data-i18n="contact.focusLabel">Foco Principal</span>
@@ -713,7 +727,8 @@
       <div class="footer-right">
         <p class="footer-copy">&copy; <span id="current-year">2026</span> Pedro Miguel. <span
             data-i18n="footer.rights">Todos os direitos reservados.</span></p>
-        <a href="#hero" class="back-to-top" aria-label="Voltar ao topo" data-i18n="footer.top">Topo ↑</a>
+        <a href="#hero" class="back-to-top" aria-label="Voltar ao topo" data-i18n-aria="a11y.backToTop"
+          data-i18n="footer.top">Topo ↑</a>
       </div>
     </div>
   </footer>
@@ -722,9 +737,9 @@
   <div class="sr-only" id="a11y-announcer" aria-live="polite" aria-atomic="true"></div>
 
   <!-- Scripts (Relative paths for GitHub Pages) -->
-  <script src="./assets/js/i18n.js"></script>
-  <script src="./assets/js/data.js"></script>
-  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/data.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
 </body>
 
 </html>

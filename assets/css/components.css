@@ -573,7 +573,93 @@
 .project-card p {
   font-size: 0.93rem;
   color: var(--color-text-muted);
-  flex: 1;
+}
+
+.project-featured {
+  border-color: var(--color-accent-border);
+}
+
+.project-visual {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: #14161A;
+}
+
+.project-visual svg {
+  width: 100%;
+  height: auto;
+}
+
+.project-toggle-btn {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(23, 25, 29, 0.72);
+  border: 1px solid var(--color-border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.project-toggle-btn:hover {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+.project-details {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.project-spec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.project-spec-list dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+  margin-bottom: 0.2rem;
+}
+
+.project-spec-list dd {
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.project-feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.project-feature-list li {
+  position: relative;
+  padding-left: 0.9rem;
+}
+
+.project-feature-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--color-accent);
 }
 
 /* Education Cards */
